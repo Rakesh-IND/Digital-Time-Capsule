@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+Thumbs.db
+.vercel
+
+# Environment files — keep .env.example templates
+.env
+.env.*
+!.env.example
